@@ -13,6 +13,7 @@ public class FlatMapTest {
 				Arrays.asList(5,6)
 				);
 		list.stream().flatMap(flat->flat.stream()).forEach(System.out::println);
+		
 	}
 
 }

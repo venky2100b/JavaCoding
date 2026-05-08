@@ -18,12 +18,14 @@ public static void main(String[] args) {
 	
 	// sort the employees based on there salary
 	//List<Employee> list = empList.stream().sorted((e1,e2)-> e2.getSalary()-e1.getSalary()).collect(Collectors.toList());
-	
+	System.out.println(empList.stream().sorted(Comparator.comparing(Employee::getSalary).reversed()).collect(Collectors.toList()));
+	System.err.println(empList.stream().sorted(Comparator.comparing(Employee::getSalary)).collect(Collectors.toList()));
+
 	// fetch top3 salaries
 
 	//List<Employee> list = empList.stream().sorted((e1,e2)-> e2.getSalary()-e1.getSalary()).limit(3).collect(Collectors.toList());
 	
-	// salaries lesstthan 3rd highest salary
+	// salaries less than 3rd highest salary
 	
 	List<Employee> list = empList.stream().sorted((e1,e2)-> e2.getSalary()-e1.getSalary()).skip(3).collect(Collectors.toList());
 

@@ -10,6 +10,7 @@ public class ReduceTest {
 		
 		int tot = list.stream().reduce(1,(x,y) -> x*y);
 		System.out.println(tot);
+		
 
 	}
 

@@ -20,17 +20,16 @@ public class AnagramIntArray {
 		
 	    Arrays.sort(ch);
 		Arrays.sort(ch2);
-		if(!new String(ch).equals(new String(ch2))) {
-			
-			System.out.println("not anagram");
-			return false;
-		}
-		else {
-			
-			System.out.println("anagram");
-			return true;
-			}
-
+		
+		return Arrays.equals(ch, ch2);
+		
+		/*
+		 * if(!new String(ch).equals(new String(ch2))) {
+		 * 
+		 * System.out.println("not anagram"); return false; } else {
+		 * 
+		 * System.out.println("anagram"); return true; }
+		 */
 	}
 	
 	public static boolean anagram(String str1,String str2) {

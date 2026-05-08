@@ -8,8 +8,8 @@ public class RangeTest {
 
 	public static void main(String[] args) {
 
-		IntStream.range(1, 5).forEach(System.out::println);
-		IntStream.rangeClosed(1, 5).forEach(System.out::println);
+		IntStream.range(1, 5).forEach(System.out::print);
+		IntStream.rangeClosed(1, 5).forEach(System.err::print);
 		
 		String[] list = {"ram","sampath","james"};
 		
