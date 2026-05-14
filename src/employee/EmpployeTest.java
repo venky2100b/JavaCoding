@@ -1,14 +1,13 @@
-package streams;
+package employee;
 
  import java.util.*;
  import java.util.stream.Collectors;
-
-import pojo.Employee;
 
 public class EmpployeTest {
 public static void main(String[] args) {
 	
 	List<Employee> empList=new ArrayList();
+	
 	empList.add(new Employee(0, "ram", 2000, "Hr"));
 	empList.add(new Employee(1, "sam", 1000, "admin"));
 	empList.add(new Employee(2, "honey", 9000, "IT"));

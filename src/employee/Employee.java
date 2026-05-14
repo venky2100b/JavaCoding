@@ -1,5 +1,6 @@
-package pojo;
+package employee;
 
+import java.util.List;
 import java.util.Objects;
 
 public class Employee {
@@ -7,6 +8,7 @@ public class Employee {
 	String name;
 	int Salary;
 	String dept;
+	List<Projects> projects; 
 	public int getId() {
 		return id;
 	}
@@ -28,6 +30,20 @@ public class Employee {
 		this.name = name;
 		Salary = salary;
 		this.dept = dept;
+	}
+	public Employee(int id, String name, int salary, String dept, List<Projects> projects) {
+		super();
+		this.id = id;
+		this.name = name;
+		Salary = salary;
+		this.dept = dept;
+		this.projects = projects;
+	}
+	public List<Projects> getProjects() {
+		return projects;
+	}
+	public void setProjects(List<Projects> projects) {
+		this.projects = projects;
 	}
 	public int getSalary() {
 		return Salary;

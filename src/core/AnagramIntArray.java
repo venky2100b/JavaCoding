@@ -37,6 +37,7 @@ public class AnagramIntArray {
 		for(int i =0;i<str1.length();i++) {
 			if(str1.length()!=str2.length())
 				return false;
+			
 			arr[str1.charAt(i)]++;
 			arr[str2.charAt(i)]--;
 		}

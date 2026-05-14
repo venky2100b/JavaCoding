@@ -15,6 +15,8 @@ public class RangeTest {
 		
 
 		IntStream.range(0, list.length).forEach(i->System.out.println("item-"+list[i]));
+		
+		IntStream.range(1, 4).forEach(System.out::println);// 4 is exclusive
 
 	}
 
